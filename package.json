@@ -1,7 +1,10 @@
 {
-  "name": "mcp-server-and-client",
+  "name": "@iflow-mcp/MCP",
   "version": "1.0.0",
-  "main": "src/server.ts",
+  "main": "build/server.js",
+  "bin": {
+    "MCP": "build/server.js"
+  },
   "scripts": {
     "server:build": "tsc",
     "server:build:watch": "tsc --watch --resolveJsonModule",

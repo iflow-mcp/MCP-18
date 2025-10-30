@@ -37,7 +37,7 @@ server.resource("users", "users://all", {
     };
 });
 server.resource("user-details", new mcp_js_1.ResourceTemplate("users://{userId}/profile", { list: undefined }), {
-    description: "Get a user's details from teh database",
+    description: "Get a user's details from the database",
     title: "User Details",
     mimeType: "application/json",
 }, async (uri, { userId }) => {
@@ -117,7 +117,7 @@ server.tool("create-random-user", "Create a random user with fake data", {
                     role: "user",
                     content: {
                         type: "text",
-                        text: "Generate fake user data. The user should have a realistic name, email, address, and phone number. Return this data as a JSON object with no other text or formatter so it can be used with JSON.parse.",
+                        text: "Generate fake user data. The user should have a realistic name, email, address, age, and phone number. Return this data as a JSON object with no other text or formatter so it can be used with JSON.parse.",
                     },
                 },
             ],
@@ -155,7 +155,7 @@ server.prompt("generate-fake-user", "Generate a fake user based on a given name"
                 role: "user",
                 content: {
                     type: "text",
-                    text: `Generate a fake user with the name ${name}. The user should have a realistic email, address, and phone number.`,
+                    text: `Generate a fake user with the name ${name}. The user should have a realistic email, address, age, and phone number.`,
                 },
             },
         ],
