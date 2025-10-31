@@ -1,9 +1,9 @@
 {
-  "name": "@iflow-mcp/MCP",
-  "version": "1.0.0",
+  "name": "@iflow-mcp/mcp",
+  "version": "1.0.9",
   "main": "build/server.js",
   "bin": {
-    "MCP": "build/server.js"
+    "mcp": "build/server.js"
   },
   "scripts": {
     "server:build": "tsc",
